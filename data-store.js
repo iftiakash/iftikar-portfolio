@@ -132,7 +132,14 @@
         overview: 'A web-based point of sale (POS) system for handling sales.',
         problem: 'Small shops need a simple way to record sales and manage products.',
         solution: 'I built a web POS system that records sales and manages products.',
-        features: [' POS & Billing System'],
+        features: [' - POS & Billing
+                     - Sales & Purchase
+                     - Product & Inventory
+                     - Customer & Supplier
+                     - Payment & Invoice
+                     - Reports & Analytics
+                     - User Management
+                     - System Settings'],
         approach: 'Add a short note on how you built it.',
         github: '#',
         demo: 'https://github.com/iftiakash/pos'
