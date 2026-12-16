@@ -48,7 +48,7 @@
       floatingCard2Value: "B.Sc. in CSE",
       stats: [
         { value: 4, suffix: '+', label: 'Years Experience' },
-        { value: 3, suffix: '+', label: 'Projects Built' },
+        { value: 50, suffix: '+', label: 'Projects Built' },
         { value: 1, suffix: '', label: "Bachelor's Degree in CSE" },
         { value: 10, suffix: '+', label: 'Technologies Used' }
       ],
@@ -95,7 +95,7 @@
       {
         id: 'proj-1',
         number: '01',
-        title: 'idalbd.com',
+        title: 'idlbd.com',
         tags: 'Learning Platform · Web Application',
         image: 'photo/project1.jpg',
         description: 'A web-based learning platform.',
@@ -105,7 +105,7 @@
         features: ['Add your real features here'],
         approach: 'Add a short note on how you built it.',
         github: '#',
-        demo: 'https://idalbd.com'
+        demo: 'https://idlbd.com'
       },
       {
         id: 'proj-2',
