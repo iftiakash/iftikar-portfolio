@@ -119,8 +119,8 @@
         solution: 'I built an assistant app that keeps this information in one place.',
         features: ['Add your real features here'],
         approach: 'Add a short note on how you built it.',
-        github: '#',
-        demo: '#'
+        github: '',
+        demo: 'https://github.com/iftiakash/pos'
       },
       {
         id: 'proj-3',
