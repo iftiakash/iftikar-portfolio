@@ -172,10 +172,10 @@
     var whatsappClose = c.whatsapp ? '</a>' : '</div>';
 
     container.innerHTML =
-      '<div class="contact-info-item">' +
+      '<a class="contact-info-item" href="https://mail.google.com/mail/?view=cm&fs=1&to=' + esc(c.email) + '" target="_blank" rel="noopener">' +
         '<div class="contact-info-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>' +
-        '<div><span class="contact-info-item__label">Email</span><p class="contact-info-item__value"><a href="mailto:' + esc(c.email) + '">' + esc(c.email) + '</a></p></div>' +
-      '</div>' +
+        '<div><span class="contact-info-item__label">Email</span><p class="contact-info-item__value">' + esc(c.email) + '</p></div>' +
+      '</a>' +
       whatsappHtml +
         '<div class="contact-info-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.6-1.2A9 9 0 1012 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 9.5c.3 2.3 2.7 4.7 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>' +
         '<div><span class="contact-info-item__label">WhatsApp</span><p class="contact-info-item__value">' + esc(c.whatsapp || c.whatsappLabel || 'Available on request') + '</p></div>' +
