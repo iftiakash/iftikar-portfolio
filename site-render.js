@@ -25,6 +25,11 @@
     return div.innerHTML;
   }
 
+  /* Gmail compose link: opens Gmail in a new tab, no mail app needed */
+  function gmailLink(email) {
+    return 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(email || '');
+  }
+
   function bindText() {
     document.querySelectorAll('[data-bind]').forEach(function (el) {
       var path = el.getAttribute('data-bind');
@@ -45,7 +50,17 @@
     document.querySelectorAll('[data-bind-href]').forEach(function (el) {
       var path = el.getAttribute('data-bind-href');
       var value = path.split('.').reduce(function (obj, key) { return obj && obj[key]; }, data);
-      if (value) el.setAttribute('href', path.indexOf('email') !== -1 ? 'mailto:' + value : value);
+      if (value) el.setAttribute('href', path.indexOf('email') !== -1 ? gmailLink(value) : value);
+    });
+  }
+
+  /* Any email link on the page (mailto:) opens Gmail compose instead */
+  function fixEmailLinks() {
+    document.querySelectorAll('a[href^="mailto:"]').forEach(function (el) {
+      var email = el.getAttribute('href').replace(/^mailto:/i, '').split('?')[0];
+      el.setAttribute('href', gmailLink(email));
+      el.setAttribute('target', '_blank');
+      el.setAttribute('rel', 'noopener');
     });
   }
 
@@ -161,6 +176,7 @@
 
   /* ---------------------------------------------------------
      CONTACT — info cards
+     Email card opens Gmail compose (works without a mail app).
   --------------------------------------------------------- */
   function renderContactInfo() {
     var container = document.getElementById('contactInfoList');
@@ -172,7 +188,7 @@
     var whatsappClose = c.whatsapp ? '</a>' : '</div>';
 
     container.innerHTML =
-      '<a class="contact-info-item" href="https://mail.google.com/mail/?view=cm&fs=1&to=' + esc(c.email) + '" target="_blank" rel="noopener">' +
+      '<a class="contact-info-item" href="' + esc(gmailLink(c.email)) + '" target="_blank" rel="noopener">' +
         '<div class="contact-info-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>' +
         '<div><span class="contact-info-item__label">Email</span><p class="contact-info-item__value">' + esc(c.email) + '</p></div>' +
       '</a>' +
@@ -190,7 +206,7 @@
     if (!container || !data.contact) return;
     var c = data.contact;
     container.innerHTML =
-      '<a href="mailto:' + esc(c.email) + '">' + esc(c.email) + '</a>';
+      '<a href="' + esc(gmailLink(c.email)) + '" target="_blank" rel="noopener">' + esc(c.email) + '</a>';
   }
 
   /* ---------------------------------------------------------
@@ -207,6 +223,7 @@
   renderAwards();
   renderContactInfo();
   renderFooterSocial();
+  fixEmailLinks();
 
   // Expose the rendered project list for script.js's modal to consume.
   window.IftikarPortfolioProjects = data.portfolioProjects;
