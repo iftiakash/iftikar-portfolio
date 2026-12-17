@@ -102,7 +102,7 @@
         overview: 'idalbd.com is a web-based learning platform that I built.',
         problem: 'Learners need one place to find and follow learning content online.',
         solution: 'I built a web platform that brings learning content together in one place.',
-        features: ['Online Courses, Student Enrollment, Video Classes, Online Exams, Assignments & Notes, Instructor Management, Progress Tracking, Online Payments'],
+        features: 'Online Courses, Student Enrollment, Video Classes, Online Exams, Assignments & Notes, Instructor Management, Progress Tracking, Online Payments',
         approach: 'Developed a responsive e-learning platform with course management, online classes, and student tracking.',
         github: '#',
         demo: 'https://idlbd.com'
@@ -132,7 +132,7 @@
         overview: 'A web-based point of sale (POS) system for handling sales.',
         problem: 'Small shops need a simple way to record sales and manage products.',
         solution: 'I built a web POS system that records sales and manages products.',
-        features: ['POS & Billing, Sales & Purchase, Product & Inventory, Customer & Supplier, Payment & Invoice, Reports & Analytics User Management System Settings'],
+        features: 'POS & Billing, Sales & Purchase, Product & Inventory, Customer & Supplier, Payment & Invoice, Reports & Analytics User Management System Settings',
         approach: 'Built using a responsive admin dashboard template with a structured frontend, backend integration, database management, and reusable components for efficient POS operations.',
         github: '#',
         demo: 'https://github.com/iftiakash/pos'
