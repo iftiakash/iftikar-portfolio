@@ -117,10 +117,10 @@
         overview: 'An application that helps manage university-related tasks and information.',
         problem: 'University information and tasks are often spread across many places.',
         solution: 'I built an assistant app that keeps this information in one place.',
-        features: ['Add your real features here'],
-        approach: 'Add a short note on how you built it.',
+        features: ['Admin Panel, Android Application, Firebase Authentication & Firestore, Node.js & Python Functions, Database Management, API Integration'],
+        approach: 'Built using Kotlin and Gradle, with Firebase for backend services, Firestore for database management, and Node.js/Python functions for backend operations.',
         github: '',
-        demo: 'https://github.com/iftiakash/pos'
+        demo: 'https://github.com/iftiakash/University-Management-Assistant'
       },
       {
         id: 'proj-3',
