@@ -117,7 +117,7 @@
         overview: 'An application that helps manage university-related tasks and information.',
         problem: 'University information and tasks are often spread across many places.',
         solution: 'I built an assistant app that keeps this information in one place.',
-        features: ['Admin Panel, Android Application, Firebase Authentication & Firestore, Node.js & Python Functions, Database Management, API Integration'],
+        features: ['User Authentication, AI Assistant, Faculty Management, Deadline Tracking, Notices & Results, Ticketing System, Workspace Management, Insights & Analytics, Admin Management'],
         approach: 'Built using Kotlin and Gradle, with Firebase for backend services, Firestore for database management, and Node.js/Python functions for backend operations.',
         github: '',
         demo: 'https://github.com/iftiakash/University-Management-Assistant'
@@ -133,7 +133,7 @@
         problem: 'Small shops need a simple way to record sales and manage products.',
         solution: 'I built a web POS system that records sales and manages products.',
         features: 'POS & Billing, Sales & Purchase, Product & Inventory, Customer & Supplier, Payment & Invoice, Reports & Analytics User Management System Settings',
-        approach: 'Built using a responsive admin dashboard template with a structured frontend, backend integration, database management, and reusable components for efficient POS operations.',
+        approach: 'Built using Kotlin and Gradle, with Firebase Authentication and Firestore for backend services. Implemented Node.js and Python functions to support application features, data processing, and backend operations.',
         github: '#',
         demo: 'https://github.com/iftiakash/pos'
       }
