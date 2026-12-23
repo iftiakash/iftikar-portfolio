@@ -99,7 +99,7 @@
         tags: 'Learning Platform · Web Application',
         image: 'photo/project1.jpg',
         description: 'A web-based learning platform.',
-        overview: 'idalbd.com is a web-based learning platform that I built.',
+        overview: 'idlbd.com is a web-based learning platform that I built.',
         problem: 'Learners need one place to find and follow learning content online.',
         solution: 'I built a web platform that brings learning content together in one place.',
         features: ['Online Courses', 'Student Enrollment', 'Video Classes', 'Online Exams', 'Assignments & Notes', 'Instructor Management', 'Progress Tracking', 'Online Payments'],
