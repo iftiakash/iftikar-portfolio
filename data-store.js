@@ -133,7 +133,7 @@
         problem: 'Small shops need a simple way to record sales and manage products.',
         solution: 'I built a web POS system that records sales and manages products.',
         features:['POS & Billing', 'Sales & Purchase', 'Product & Inventory', 'Customer & Supplier', 'Payment & Invoice', 'Reports & Analytics', 'User Management', 'System Settings'],
-        approach: 'Built using Kotlin and Gradle, with Firebase Authentication and Firestore for backend services. Implemented Node.js and Python functions to support application features, data processing, and backend operations.'],
+        approach: 'Built using Kotlin and Gradle, with Firebase Authentication and Firestore for backend services. Implemented Node.js and Python functions to support application features, data processing, and backend operations.',
         github: '#',
         demo: 'https://github.com/iftiakash/pos'
       }
