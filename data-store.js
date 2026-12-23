@@ -102,7 +102,7 @@
         overview: 'idalbd.com is a web-based learning platform that I built.',
         problem: 'Learners need one place to find and follow learning content online.',
         solution: 'I built a web platform that brings learning content together in one place.',
-        features: features: ['Online Courses', 'Student Enrollment', 'Video Classes', 'Online Exams', 'Assignments & Notes', 'Instructor Management', 'Progress Tracking', 'Online Payments'],
+        features: ['Online Courses', 'Student Enrollment', 'Video Classes', 'Online Exams', 'Assignments & Notes', 'Instructor Management', 'Progress Tracking', 'Online Payments'],
         approach: 'Developed a responsive e-learning platform with course management, online classes, and student tracking.',
         github: '#',
         demo: 'https://idlbd.com'
@@ -117,7 +117,7 @@
         overview: 'An application that helps manage university-related tasks and information.',
         problem: 'University information and tasks are often spread across many places.',
         solution: 'I built an assistant app that keeps this information in one place.',
-        features: features: ['User Authentication', 'AI Assistant', 'Faculty Management', 'Deadline Tracking', 'Notices & Results', 'Ticketing System', 'Workspace Management', 'Insights & Analytics', 'Admin Management'],
+        features:['User Authentication', 'AI Assistant', 'Faculty Management', 'Deadline Tracking', 'Notices & Results', 'Ticketing System', 'Workspace Management', 'Insights & Analytics', 'Admin Management'],
         approach: 'Built using Kotlin and Gradle, with Firebase for backend services, Firestore for database management, and Node.js/Python functions for backend operations.',
         github: '',
         demo: 'https://github.com/iftiakash/University-Management-Assistant'
@@ -132,7 +132,7 @@
         overview: 'A web-based point of sale (POS) system for handling sales.',
         problem: 'Small shops need a simple way to record sales and manage products.',
         solution: 'I built a web POS system that records sales and manages products.',
-        features: ['POS & Billing', 'Sales & Purchase', 'Product & Inventory', 'Customer & Supplier', 'Payment & Invoice', 'Reports & Analytics', 'User Management', 'System Settings'],
+        features:['POS & Billing', 'Sales & Purchase', 'Product & Inventory', 'Customer & Supplier', 'Payment & Invoice', 'Reports & Analytics', 'User Management', 'System Settings'],
         approach: 'Built using Kotlin and Gradle, with Firebase Authentication and Firestore for backend services. Implemented Node.js and Python functions to support application features, data processing, and backend operations.'],
         github: '#',
         demo: 'https://github.com/iftiakash/pos'
